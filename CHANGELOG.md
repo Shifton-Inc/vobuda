@@ -9,6 +9,32 @@ installs it: `curl -fsSL https://vobuda.com/install.sh | sh`.
 
 ---
 
+## 4.3.3 — 28 November 2026
+
+**The road away from home is Tailscale.** Tor and the pairing number are gone. Install Tailscale on both Macs, sign in with one account, and a pair made at home also works when you are away; the panel says which way the link goes: at home by cable or over the network, or through Tailscale. Install 4.3.3 on both Macs and update Remote work in Plugins. A pair you made by a number in 4.3.2 may need to be made again.
+
+**Your other Macs pair by themselves through your own Tailscale.** A Mac signed in to the same Tailscale account can connect to the workshop (the Mac that does the work) with nothing pressed there. This is on from the start; "Let my Macs in from Tailscale without confirming" on the workshop turns it off. Another person's, shared and tagged devices are not let in, and the workshop lists every Mac that joined this way.
+
+**A temporary sign-in on someone else's Mac.** Connect through Tailscale as "Someone else's — temporary sign-in" for 1 to 12 hours. The link also ends when the vobuda window is closed or there is no link for 15 minutes. "Finish and erase everything" removes the link key, vobuda's settings, caches, logs and the app itself, and says what you still have to do, such as signing out of Tailscale.
+
+**The director and Codex members work on the workshop.** With Remote work on, calling a director starts it on the workshop, with the projects, memory and sign-ins that are there, and the people it hires work there too. A Codex member now goes to the workshop like a Claude one. "The director may work here" on the workshop turns this off for a Mac. If the workshop does not answer, nothing starts on your Mac until you press "Work here for now". Update the Director in Plugins; it needs this version.
+
+**The work stays on the Mac that does it.** While your director runs on the workshop, the team's sessions and saved terminal text, its history, log and rules, and your Notes are kept there. The Mac you write at keeps the pairing and your own settings. A temporary sign-in does not get the workshop's Notes.
+
+**A hire onto the other Mac shows that it is waiting.** The member's block appears at once and says which step it is on. If the link drops, the hire waits, says when it will try again and finishes by itself; closing the block cancels it.
+
+**Remote work stays on its own Mac.** Its pairs and settings no longer travel through the iCloud settings sync or into the dated archives, and a pair that came from another Mac is set aside instead of being listed. A workshop that lost its role takes it back by itself, and its service comes back without a restart. The workshop can hire people for its own work while it is paired.
+
+**Disconnecting removes everything of the link.** Keys, folders, settings and the members' copies go on both Macs, after their work is brought back. The panel says what was removed and what it kept so that no work is lost. If the other Mac does not answer, press "Disconnect" there too.
+
+**The Notes can stop blinking for a while.** Choose 1, 12 or 24 hours in the Notes panel; the button says until when, and "Blink again" ends it early. Update Notes in Plugins.
+
+**A director offers to go on with open work.** Before its first reply it looks at the status notes of your projects and says in one line what is left or waiting for you; answer "yes" to carry on. Update the Director in Plugins.
+
+**Clearer messages when something on the other Mac is wrong.** The Remote work panel now says whether Claude is missing, not found, signed out or cannot read its sign-in, and what to do; it says so too when it cannot read its own state. A hire refused for a missing git name or email names the Mac and the command.
+
+**Fixed: work and teams between two Macs.** Work brought back from members on the other Mac counts in Progress. A projects folder path copied from another Mac is read under your own home folder. Rules copied from another Mac now say what to do. `team read` answers while members are starting, and a hire onto the other Mac says "hired" only when the task has reached the member.
+
 ## 4.3.2 — 25 November 2026
 
 **Typing over a selection in an agent's input replaces it, as in a text editor.** Select a word with a double click or a drag, then type a letter or start a word: the selection goes and your text takes its place. Cmd+V with text or a picture replaces the selection the same way, and a Cmd+C between selecting and typing no longer spoils it. This works in Claude Code's full-screen mode too.

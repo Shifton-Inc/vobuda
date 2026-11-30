@@ -9,6 +9,26 @@ installs it: `curl -fsSL https://vobuda.com/install.sh | sh`.
 
 ---
 
+## 4.3.5 — 30 November 2026
+
+**One "Update all" button for vobuda and its plugins.** Instead of a separate update for each plugin, one bar says what is out. "Update all" updates vobuda first and, after the restart, the plugins by themselves; when only plugins have updates, it updates them right away. If something fails, the bar says what and why, the rest still updates, and "Try again" repeats only what failed. Claude Code and Codex keep their own buttons. This starts with the first update after 4.3.5.
+
+**Before restarting by itself after an update, vobuda checks every window.** If it finds work running in any of them, or work for another Mac, or cannot check, it does not restart by itself and says why.
+
+**The Design and Swarm plugins are gone.** They can no longer be installed or opened. If you have either, vobuda deletes it when it starts, together with the work kept in its folder. "Open as a page" in Files is now only for Markdown files.
+
+**Pages are kept apart from the program.** A site in a page block can no longer open vobuda's own pages.
+
+**Each director has its own usage cap.** "Cap N%" is now a drop-down in the director's header beside the project, no longer in the bottom strip. A pick changes only that director's cap and only that director is told. A Codex director's cap counts Codex's own limit.
+
+**The Monitor shows the processor and the video chip.** On top, the processor's name, cores and how busy it is, with a bar for each core; below, one bar for the video chip with its name, cores and how busy it is.
+
+**The Notes can remove every done note at once.** "Delete all done" asks once and leaves the rest. A note marked "sent" can be unmarked, and a command by number now refuses when the list has changed since you last read it. Update Notes in Plugins.
+
+**Agents no longer wait for a window that is closed.** With no vobuda window open, an agent's window commands answer in a few seconds that no window is open instead of hanging, and an agent outside vobuda is not told about a window it does not have.
+
+**The window works the processor less with many busy blocks.** Its files are written beside the work instead of in its way, the same state is not sent twice, and tabs you cannot see stop drawing until you open them again.
+
 ## 4.3.3 — 28 November 2026
 
 **The road away from home is Tailscale.** Tor and the pairing number are gone. Install Tailscale on both Macs, sign in with one account, and a pair made at home also works when you are away; the panel says which way the link goes: at home by cable or over the network, or through Tailscale. Install 4.3.3 on both Macs and update Remote work in Plugins. A pair you made by a number in 4.3.2 may need to be made again.

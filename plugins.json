@@ -269,11 +269,11 @@
       "vi": "Một danh sách ghi chú cho mọi dự án, ở đầu bên phải của thanh trên cùng: nhấn vào một ghi chú để mở ra, nhấn vào nội dung của nó để chuyển cho tác nhân trước mặt bạn, và bất kỳ tác nhân nào cũng sẽ thêm vào đó khi bạn nói «thêm vào ghi chú».",
       "zh": "一份列表收纳所有项目的备忘，位于顶部栏最右端：点按一条备忘即可展开，点按它的文字就会交给你面前的智能体，你说«加到备忘里»时，任何智能体都会往里添加。"
     },
-    "version": "0.0.4",
+    "version": "0.0.5",
     "surface": 7,
     "minVobuda": "4.2.8",
-    "from": "https://raw.githubusercontent.com/Shifton-Inc/vobuda/main/plugins/notes-0.0.4.zip",
-    "sha256": "4b833a41436c01c2d75bcfd72cef1ffb23961eeff1dec183956e48a9bfaef51a"
+    "from": "https://raw.githubusercontent.com/Shifton-Inc/vobuda/main/plugins/notes-0.0.5.zip",
+    "sha256": "89d23e8a92bc13d48e8cfdd9b3770211d968b1207eaec9aa15d68a0917aa0d9c"
   },
   {
     "id": "remote",
@@ -361,10 +361,10 @@
       "vi": "Cho công việc chạy trên một máy Mac khác của bạn. Giám đốc và các thành viên được tuyển làm việc ở đó cùng shell, tác tử và bài kiểm thử của họ. Chỉ cần ghép hai máy Mac một lần: dán lời mời và đối chiếu sáu từ, hoặc dùng Tailscale của bạn. Các khối của bạn vẫn ở đây. Tiện ích tắt cho đến khi bạn bật và cần được cài trên cả hai máy Mac.",
       "zh": "让工作在你的另一台 Mac 上运行。总监和它招募的成员都在那边工作，shell、代理和测试也在那里运行。两台 Mac 只需配对一次：粘贴邀请并核对六个词，或通过你自己的 Tailscale 配对。你自己的块仍留在这里。插件默认关闭，需手动开启，并且要在两台 Mac 上都安装。"
     },
-    "version": "0.0.3",
+    "version": "0.0.4",
     "surface": 6,
     "minVobuda": "4.3.3",
-    "from": "https://raw.githubusercontent.com/Shifton-Inc/vobuda/main/plugins/remote-0.0.3.zip",
-    "sha256": "15ff1d3bb15d06b745306f211de2b0435ecaaedcb4b43865a8b44c20acc2810b"
+    "from": "https://raw.githubusercontent.com/Shifton-Inc/vobuda/main/plugins/remote-0.0.4.zip",
+    "sha256": "f34d17c29df1aa7d2757a7b3a1da5a2674d8fdd2873c1529e94af12f2343337f"
   }
 ]

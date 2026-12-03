@@ -9,6 +9,22 @@ installs it: `curl -fsSL https://vobuda.com/install.sh | sh`.
 
 ---
 
+## 4.3.6 — 3 December 2026
+
+**Checks after a merge no longer load the whole Mac.** Merged pieces waiting on the same version are checked by one run, one run at a time, and all checks together stay within half the machine. A change to a project's notes alone starts no checks.
+
+**The director's block takes the keyboard by itself.** When the director's tab is shown — the window comes to the front, you switch to the tab, a director starts or a panel closes — what you type goes straight to the director, without a click. A field you are typing in keeps the keyboard.
+
+**The director's cap chip stands out.** It is amber with a small gauge and turns red when a limit stops hiring; its tooltip says which limit.
+
+**The Monitor colours each core by its kind.** Each core bar takes the colour of its kind, as the Mac itself names them, with a short legend of each kind's load under the bars.
+
+**Usage counts no longer ask at first start.** They are on, with the switch in Settings → Data and privacy; a settings file that cannot be read sends nothing.
+
+**A release builds for the Mac and both Linux systems at the same time** when the machine is otherwise free, and stops with a plain message if one build dies.
+
+**The "awake" switch lets the Mac sleep on time** even when its moment passes while it is settling.
+
 ## 4.3.5 — 30 November 2026
 
 **One "Update all" button for vobuda and its plugins.** Instead of a separate update for each plugin, one bar says what is out. "Update all" updates vobuda first and, after the restart, the plugins by themselves; when only plugins have updates, it updates them right away. If something fails, the bar says what and why, the rest still updates, and "Try again" repeats only what failed. Claude Code and Codex keep their own buttons. This starts with the first update after 4.3.5.

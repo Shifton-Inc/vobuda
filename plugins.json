@@ -269,11 +269,11 @@
       "vi": "Một danh sách ghi chú cho mọi dự án, ở đầu bên phải của thanh trên cùng: nhấn vào một ghi chú để mở ra, nhấn vào nội dung của nó để chuyển cho tác nhân trước mặt bạn, và bất kỳ tác nhân nào cũng sẽ thêm vào đó khi bạn nói «thêm vào ghi chú».",
       "zh": "一份列表收纳所有项目的备忘，位于顶部栏最右端：点按一条备忘即可展开，点按它的文字就会交给你面前的智能体，你说«加到备忘里»时，任何智能体都会往里添加。"
     },
-    "version": "0.0.6",
+    "version": "0.0.7",
     "surface": 7,
     "minVobuda": "4.2.8",
-    "from": "https://raw.githubusercontent.com/Shifton-Inc/vobuda/main/plugins/notes-0.0.6.zip",
-    "sha256": "031d3ad9334821e964de4084bd4abec6d56b6ae993ab94b3a53b9254a085a771"
+    "from": "https://raw.githubusercontent.com/Shifton-Inc/vobuda/main/plugins/notes-0.0.7.zip",
+    "sha256": "b771adfc416497c0945705d44493e80ffc5c263e9c171bcf5afa83fdb0ce3efc"
   },
   {
     "id": "remote",

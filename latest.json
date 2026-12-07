@@ -1,19 +1,19 @@
 {
-  "version": "4.3.6",
-  "released": "2026-12-03",
-  "url": "https://vobuda.com/vobuda-4.3.6-macos-arm64.pkg",
-  "sha256": "f0b88a9a08d3e5b48eac5e302eabc2f8437eb69b05b44275b1c2f4fdb7ac7c97",
-  "size": 13166983,
+  "version": "4.3.7",
+  "released": "2026-12-07",
+  "url": "https://vobuda.com/vobuda-4.3.7-macos-arm64.pkg",
+  "sha256": "1eb07727531779ce2d955b4083776db73481986b4df6461802e485e44c6a5587",
+  "size": 13374953,
   "macos": {
     "arm64": {
-      "url": "https://vobuda.com/vobuda-4.3.6-macos-arm64.pkg",
-      "sha256": "f0b88a9a08d3e5b48eac5e302eabc2f8437eb69b05b44275b1c2f4fdb7ac7c97",
-      "size": 13166983
+      "url": "https://vobuda.com/vobuda-4.3.7-macos-arm64.pkg",
+      "sha256": "1eb07727531779ce2d955b4083776db73481986b4df6461802e485e44c6a5587",
+      "size": 13374953
     },
     "x86_64": {
-      "url": "https://vobuda.com/vobuda-4.3.6-macos-x86_64.pkg",
-      "sha256": "dca17a0bb1b09d7a44b02ec5fa0d6152690ca424c9972d75ce5e73ac42c79f8b",
-      "size": 14082853
+      "url": "https://vobuda.com/vobuda-4.3.7-macos-x86_64.pkg",
+      "sha256": "6ff12fd89e5242ebb18303db417c811a211d822c847084413ec5a6c24599ea46",
+      "size": 14314574
     }
   },
   "minimumSystemVersion": "10.15",

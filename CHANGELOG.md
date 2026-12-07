@@ -9,6 +9,48 @@ installs it: `curl -fsSL https://vobuda.com/install.sh | sh`.
 
 ---
 
+## 4.3.7 — 7 December 2026
+
+**Monitor your workshop Mac from the paired Mac.**
+
+**Notes sync between paired Macs and keep edits made offline.**
+
+**Your Dock buttons stay the same on both Macs.**
+
+**Remote work opens without freezing or showing a blank panel.**
+
+**Codex members on the other Mac start with access to their own copy of the project.**
+
+**Codex members’ replies reach the director, and their cards show when Codex is available.**
+
+**Use this Mac’s power to start new members here, then switch back to the workshop whenever you want.**
+
+**The director only gets alerts that need action, Progress counts merged work, and routine notices go to the log.**
+
+**Folded Claude members get an immediate refusal when a tool needs permission.**
+
+**vobuda warns you three days before your Claude sign-in expires.**
+
+**In Settings, choose how the director reports, how much detail it gives, and how it hires.**
+
+**See and edit the context the window gives the director and members, with its token cost. You can turn off the rules block in Settings.**
+
+**Leave comments directly on a sketch.**
+
+**Roles can learn from work. Accept or reject proposed changes, or restore an earlier version.**
+
+**The director’s role has clearer instructions.**
+
+**The Map leaves out members’ project copies.**
+
+**Fault reports remove passwords, downloads use HTTPS, and buttons from the other Mac cannot run commands.**
+
+**The Linux arm64 and amd64 packages can build side by side.**
+
+**Project checks run more reliably.**
+
+**Translations are up to date.**
+
 ## 4.3.6 — 3 December 2026
 
 **Checks after a merge no longer load the whole Mac.** Merged pieces waiting on the same version are checked by one run, one run at a time, and all checks together stay within half the machine. A change to a project's notes alone starts no checks.

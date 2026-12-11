@@ -20,27 +20,27 @@
   "notes": "https://vobuda.com/download/#versions",
   "install": "curl -fsSL https://vobuda.com/install.sh | sh",
   "linux": {
-    "version": "4.3.7",
+    "version": "4.3.8",
     "packages": {
-      "vobuda-4.3.7-linux-amd64.deb": {
-        "url": "https://github.com/Shifton-Inc/vobuda/releases/download/v4.3.7/vobuda-4.3.7-linux-amd64.deb",
-        "sha256": "bda16555ede960cf826643346bc9742320ad0b50c3937ca7750af2c714ba508d",
-        "size": 14591818
+      "vobuda-4.3.8-linux-amd64.deb": {
+        "url": "https://github.com/Shifton-Inc/vobuda/releases/download/v4.3.8/vobuda-4.3.8-linux-amd64.deb",
+        "sha256": "4fb6daeed0ff1dfe7991410f554c192438ed97df691a8f4cb1942b756a74edcf",
+        "size": 14719140
       },
-      "vobuda-4.3.7-linux-arm64.deb": {
-        "url": "https://github.com/Shifton-Inc/vobuda/releases/download/v4.3.7/vobuda-4.3.7-linux-arm64.deb",
-        "sha256": "a5fa939fdc8bb367be631a1a2e2b990f3f4bdeb32ea52307cfdfaee05a2fb028",
-        "size": 14081124
+      "vobuda-4.3.8-linux-arm64.deb": {
+        "url": "https://github.com/Shifton-Inc/vobuda/releases/download/v4.3.8/vobuda-4.3.8-linux-arm64.deb",
+        "sha256": "7c05825bb3f9e86895dd60e38e84a46b2fc0858a994911b9a471b5efd8b69274",
+        "size": 14203352
       },
-      "vobuda-4.3.7-linux-amd64.AppImage": {
-        "url": "https://github.com/Shifton-Inc/vobuda/releases/download/v4.3.7/vobuda-4.3.7-linux-amd64.AppImage",
-        "sha256": "8567e113f5590d38c77450a9ce001a73785a4326e6b1eee57f057677539561ac",
-        "size": 92551672
+      "vobuda-4.3.8-linux-amd64.AppImage": {
+        "url": "https://github.com/Shifton-Inc/vobuda/releases/download/v4.3.8/vobuda-4.3.8-linux-amd64.AppImage",
+        "sha256": "fbbf39c143acdf82fb6d3c036963c1d71de1fc3eeb16981be4b403669340988f",
+        "size": 92662264
       },
-      "vobuda-4.3.7-linux-arm64.AppImage": {
-        "url": "https://github.com/Shifton-Inc/vobuda/releases/download/v4.3.7/vobuda-4.3.7-linux-arm64.AppImage",
-        "sha256": "0fb72e45c3ef1cbd400cfc4d9619b7634816f40f33e384b3a7c62e1fd6ea5a23",
-        "size": 90229256
+      "vobuda-4.3.8-linux-arm64.AppImage": {
+        "url": "https://github.com/Shifton-Inc/vobuda/releases/download/v4.3.8/vobuda-4.3.8-linux-arm64.AppImage",
+        "sha256": "3f249dbf6f9683abe0a2824c7e61ff88ab46216975f8813aad168ed47b960540",
+        "size": 90343944
       }
     }
   }

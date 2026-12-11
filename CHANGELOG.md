@@ -9,6 +9,38 @@ installs it: `curl -fsSL https://vobuda.com/install.sh | sh`.
 
 ---
 
+## 4.3.8 — 11 December 2026
+
+**A scrolled-up window stays where you put it while an agent writes, even when the agent redraws its whole screen.**
+
+**A question or answer an agent addresses to you stays in front of you until you answer or scroll on; after your answer the view moves to the next one, or to the bottom.**
+
+**Change a working member's model and effort from its card; the lists come from Claude Code's and Codex's own catalogs.**
+
+**Give each director its own share of the week, beside the week's limit.**
+
+**New plugin Claude Duet: a task sent from Claude Duet opens a new director here and its answer goes back.**
+
+**New plugin Codex Dots: the same for OpenAI's dots in ChatGPT, with the plans it works on shown when you switch it on.**
+
+**Notes: a reminder can open a new director with the note as its task; the note's mark shows that director.**
+
+**Plugins can open a director and show it; only the program's own processes for a plugin may do so.**
+
+**The week's limit is no longer announced as reset when two readings disagree.**
+
+**A member that is still writing is no longer called stuck.**
+
+**Notes made on a desk while the workshop is unreachable survive a quit; an unreadable offline-edits file is kept, not overwritten.**
+
+**Restoring settings is no longer undone by a save that finishes at the same moment.**
+
+**Sketch pins no longer use the processor while nothing moves.**
+
+**Project checks are steadier.**
+
+**Translations updated.**
+
 ## 4.3.7 — 7 December 2026
 
 **Monitor your workshop Mac from the paired Mac.**

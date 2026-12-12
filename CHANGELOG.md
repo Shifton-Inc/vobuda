@@ -9,6 +9,28 @@ installs it: `curl -fsSL https://vobuda.com/install.sh | sh`.
 
 ---
 
+## 4.3.9 — 12 December 2026
+
+**Keep your place while reading.** Scroll up and the page stays on the line you’re reading while new text arrives. Scroll to the bottom to follow new text again. The automatic pause for questions and replies introduced in 4.3.8 has been removed.
+
+**The director’s page stays put while you type.** It also keeps your reading position as members join, fold away, hand over, or leave.
+
+**Change a member’s model or effort from its card.** The change takes effect right away, even mid-turn.
+
+**A director’s weekly share counts what the director and its team have used since you assigned it.**
+
+**A new director opens quietly.** It says “Ready to work. What are we doing?” and you can start typing right away.
+
+**Duet and Dots are now one plugin, Chat Tasks.** Each keeps its own button and has its own switch. Turn off either one to hide its button and pause its tasks. Your connection is kept for when you turn it back on.
+
+**Every plugin explains how to get started.** See what you’ll need before installing, then use First steps for what to do next.
+
+**Codex updates the copy your shell uses.** If you have more than one copy, the update notice shows which one will be updated.
+
+**Fewer false stuck alerts and fresher Progress counts.** The director gets the current count of registered work, and long tasks that are still making progress are less likely to trigger an alert.
+
+**Settings and agent status save reliably when several updates arrive together.** Pairing also stops waiting if the other Mac sends only part of its reply.
+
 ## 4.3.8 — 11 December 2026
 
 **A scrolled-up window stays where you put it while an agent writes, even when the agent redraws its whole screen.**

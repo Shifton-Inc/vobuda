@@ -9,6 +9,56 @@ installs it: `curl -fsSL https://vobuda.com/install.sh | sh`.
 
 ---
 
+## 4.4.0 — 16 December 2026
+
+**The director can no longer merge protected files on its own.** Changes to git hooks, agent settings or MCP setup merge only after you type the approval yourself (with Touch ID on a Mac that has it); `AGENTS.md` alone takes a typed yes, which now survives a restart and a failed attempt. The window also no longer marks broad folders, such as your common projects folder, as trusted for Codex or Claude.
+
+**Set limits separately for Claude and Codex.** When both agents are set up and ready to use, both limits menus show separate sections for Claude and Codex. You can choose a different value in each section. If only one agent is ready, only its section appears.
+
+**Keep typing after dropping a picture.** The director keeps keyboard focus when you drop a picture into its terminal.
+
+**Find and continue past conversations.** The Past conversations menu has two tabs, **Directors** and **All folders**, and remembers which one you last used. In **Directors**, conversations are grouped by project. Select one to see a short summary, then choose **Continue conversation** to pick up where you left off.
+
+**See the effort the director started with.** The model menu shows the starting effort level and marks it as the default when the director inherited that setting.
+
+**Hiring keeps the director’s column the same width.** New members join the team column without squeezing the director’s terminal.
+
+**Members’ reports reach the director even when they run a helper.** Members who have finished their work can be let go.
+
+**Mac builds now require Apple silicon.** Intel Macs stay on 4.3.9. If you see an offer to update to 4.4.0, the installer stops before downloading and explains that 4.3.9 is the last version for your Mac.
+
+**BMad Method was updated to 7.2.1.**
+
+**A member’s copy has the project’s skills.** When a member is hired, its copy of the project gets the skills, commands and agent instructions that git does not carry, BMad included. They go when the copy goes.
+
+**Escape closes the top popup, and only that.** The share, model, Past conversations and every other menu close on Escape the way the limits menu does, the newest first, and the press never reaches the agent's block, which could have taken it as an interrupt.
+
+**The first click after a restart selects the tab.** A click that only brought the window forward is now completed on the tab you pressed.
+
+**Times beside the lines stay with their lines, or are not shown.** After the window is resized, a line keeps the minute it was written in, or shows none when the window cannot be sure of it. Rules, borders, an agent’s input box and its footer never show a minute, and a conversation an agent draws again after a restart shows none.
+
+**The command line says when it cannot.** `vobuda do` with a name the window does not know, or an action that cannot be done, prints why and exits with an error instead of staying silent. `vobuda do app.quit` now quits the program as the menu's Quit does.
+
+**A press says what it really changed.** `vobuda press` waits for the screen to finish drawing before it answers, and names a tab that switched even when the strip has not drawn it yet.
+
+**Editing the agent list no longer drops a team.** A director or member whose agent keeps running stays on the team, whatever you change in `agents.json`, until that agent ends.
+
+**Summaries use your own agent account.** When a director stops working, vobuda asks the same agent, Claude Code or Codex, for the summary, using an inexpensive model from that agent’s own list and staying within a daily limit. Opening the menu spends nothing. If a conversation’s folder is gone, **Continue conversation** says which folder instead of starting somewhere else. They are asked only on your own Claude or ChatGPT subscription, and you can turn them off in Settings → Agents.
+
+**A restart brings your team back as it was.** Directors resume their own conversations and keep their project, members you dismissed stay dismissed, and the keyboard goes to the director. A reply to the restart message no longer takes you to another tab. The offer to bring back a team after you quit stays until you answer it.
+
+**A tab’s close button that has just moved ignores the click.** Tabs widen on their own after a start, so a click aimed at one tab no longer closes the one that slid under the pointer.
+
+**Merging a member’s work is smoother.** You can merge it as soon as the member reports. If the only protected file it changes is the project’s `AGENTS.md`, you approve it by typing `yes` in the director’s terminal and pressing Enter.
+
+**Codex starts and stops cleanly.** vobuda marks the folder as trusted for Codex before a director or a member starts there, so it no longer waits at that question; a folder you marked untrusted stays so. Closing a Codex terminal no longer leaves Codex running in the background.
+
+**Menus and notices tidy up after themselves.** Closing the limit, share or progress menu puts the keyboard back in the director. Notices about a finished dismissal or merge leave on their own, and **New** clears the old progress and tab title while keeping your limit and share.
+
+**The first member opens beside the director** even if the director asked to fold it, and the director’s terminal widens again when members leave.
+
+**Limits follow your Claude profile.** If you use `CLAUDE_CONFIG_DIR`, sign-in, usage and cost are read from that profile.
+
 ## 4.3.9 — 12 December 2026
 
 **Keep your place while reading.** Scroll up and the page stays on the line you’re reading while new text arrives. Scroll to the bottom to follow new text again. The automatic pause for questions and replies introduced in 4.3.8 has been removed.

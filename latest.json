@@ -1,46 +1,41 @@
 {
-  "version": "4.3.9",
-  "released": "2026-12-12",
-  "url": "https://vobuda.com/vobuda-4.3.9-macos-arm64.pkg",
-  "sha256": "791d6cc1acd3132bd4573e312ecab004196156c01969c2876fc4b9751c7b2e10",
-  "size": 13793417,
+  "version": "4.4.0",
+  "released": "2026-12-16",
+  "url": "https://vobuda.com/vobuda-4.4.0-macos-arm64.pkg",
+  "sha256": "acd49cd1d2259bb47082b7807cb035335e6a0e4cd786e8d877d0ddbc7f74deac",
+  "size": 14750273,
   "macos": {
     "arm64": {
-      "url": "https://vobuda.com/vobuda-4.3.9-macos-arm64.pkg",
-      "sha256": "791d6cc1acd3132bd4573e312ecab004196156c01969c2876fc4b9751c7b2e10",
-      "size": 13793417
-    },
-    "x86_64": {
-      "url": "https://vobuda.com/vobuda-4.3.9-macos-x86_64.pkg",
-      "sha256": "9ff9fa807d12491af08534c1be4c1551c54d5803fc4acc0967ff9948b2b6786f",
-      "size": 14772764
+      "url": "https://vobuda.com/vobuda-4.4.0-macos-arm64.pkg",
+      "sha256": "acd49cd1d2259bb47082b7807cb035335e6a0e4cd786e8d877d0ddbc7f74deac",
+      "size": 14750273
     }
   },
   "minimumSystemVersion": "10.15",
   "notes": "https://vobuda.com/download/#versions",
   "install": "curl -fsSL https://vobuda.com/install.sh | sh",
   "linux": {
-    "version": "4.3.9",
+    "version": "4.4.0",
     "packages": {
-      "vobuda-4.3.9-linux-amd64.deb": {
-        "url": "https://github.com/Shifton-Inc/vobuda/releases/download/v4.3.9/vobuda-4.3.9-linux-amd64.deb",
-        "sha256": "b13bd12bcd9739431ee8d042bdad817a6d9031c8d07f1875f9becc3b1e251db5",
-        "size": 15065096
+      "vobuda-4.4.0-linux-amd64.deb": {
+        "url": "https://github.com/Shifton-Inc/vobuda/releases/download/v4.4.0/vobuda-4.4.0-linux-amd64.deb",
+        "sha256": "d6a53bcacc480bf09e4f57fd3f4ce34e8740ac91796c59c06b13a431beb6e86a",
+        "size": 16127864
       },
-      "vobuda-4.3.9-linux-arm64.deb": {
-        "url": "https://github.com/Shifton-Inc/vobuda/releases/download/v4.3.9/vobuda-4.3.9-linux-arm64.deb",
-        "sha256": "441060572b0f54250354b13597dea110de048d76f486f00dc96e2c5f059c1114",
-        "size": 14540358
+      "vobuda-4.4.0-linux-arm64.deb": {
+        "url": "https://github.com/Shifton-Inc/vobuda/releases/download/v4.4.0/vobuda-4.4.0-linux-arm64.deb",
+        "sha256": "f4fd38370a893013b202152652258cf242f3966226bb657fe3435a7386b9d11c",
+        "size": 15738576
       },
-      "vobuda-4.3.9-linux-amd64.AppImage": {
-        "url": "https://github.com/Shifton-Inc/vobuda/releases/download/v4.3.9/vobuda-4.3.9-linux-amd64.AppImage",
-        "sha256": "6b2f998936dfd64f60673eb53fcb51436b7125e2060ceafd241d5ebb043b0b90",
-        "size": 92981752
+      "vobuda-4.4.0-linux-amd64.AppImage": {
+        "url": "https://github.com/Shifton-Inc/vobuda/releases/download/v4.4.0/vobuda-4.4.0-linux-amd64.AppImage",
+        "sha256": "32bc0e964f5ecc659747d4090b9df7749a6f0eb61a13fd05e2ca5871672f39ec",
+        "size": 93936120
       },
-      "vobuda-4.3.9-linux-arm64.AppImage": {
-        "url": "https://github.com/Shifton-Inc/vobuda/releases/download/v4.3.9/vobuda-4.3.9-linux-arm64.AppImage",
-        "sha256": "f593139c16f14ae128aee55c6aca0eebabfcfa480af65535f4446002af98b997",
-        "size": 90655240
+      "vobuda-4.4.0-linux-arm64.AppImage": {
+        "url": "https://github.com/Shifton-Inc/vobuda/releases/download/v4.4.0/vobuda-4.4.0-linux-arm64.AppImage",
+        "sha256": "8c470459442d85534369198f0b84d2c4f434b436f6f8927605c217a5efeea236",
+        "size": 91703816
       }
     }
   }
